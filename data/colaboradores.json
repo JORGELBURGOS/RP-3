@@ -1,0 +1,122 @@
+[
+  {
+    "legajo": "91",
+    "nombre": "Agustin",
+    "apellido": "Rivas",
+    "nombreCompleto": "Agustin Rivas",
+    "sector": "OPERACIONES - BO",
+    "area": "",
+    "jefe": "",
+    "rango": "Analista Sr",
+    "ANTIGUEDAD": "",
+    "Nivel Salarial": ""
+  },
+  {
+    "legajo": "102",
+    "nombre": "Belen",
+    "apellido": "Duarte",
+    "nombreCompleto": "Belen Duarte",
+    "sector": "CONTABILIDAD E IMPUESTOS",
+    "area": "",
+    "jefe": "",
+    "rango": "Analista ",
+    "ANTIGUEDAD": "",
+    "Nivel Salarial": ""
+  },
+  {
+    "legajo": "43",
+    "nombre": "Carlos",
+    "apellido": "Mena",
+    "nombreCompleto": "Carlos Mena",
+    "sector": "COMERCIAL PRIVATE BANKING",
+    "area": "",
+    "jefe": "",
+    "rango": "ASISTENTE COMERCIAL",
+    "ANTIGUEDAD": "",
+    "Nivel Salarial": ""
+  },
+  {
+    "legajo": "84",
+    "nombre": "Daniela",
+    "apellido": "Paz",
+    "nombreCompleto": "Daniela Paz",
+    "sector": "OPERACIONES - BO",
+    "area": "",
+    "jefe": "",
+    "rango": "Analista Ssr",
+    "ANTIGUEDAD": "",
+    "Nivel Salarial": ""
+  },
+  {
+    "legajo": "93",
+    "nombre": "Esteban",
+    "apellido": "Silva",
+    "nombreCompleto": "Esteban Silva",
+    "sector": "OPERACIONES - BO",
+    "area": "",
+    "jefe": "",
+    "rango": "Analista Ssr",
+    "ANTIGUEDAD": "",
+    "Nivel Salarial": ""
+  },
+  {
+    "legajo": "112",
+    "nombre": "Florencia",
+    "apellido": "Acosta",
+    "nombreCompleto": "Florencia Acosta",
+    "sector": "CONTABILIDAD E IMPUESTOS",
+    "area": "",
+    "jefe": "",
+    "rango": "Analista Jr",
+    "ANTIGUEDAD": "",
+    "Nivel Salarial": ""
+  },
+  {
+    "legajo": "99",
+    "nombre": "Gonzalo",
+    "apellido": "Ibarra",
+    "nombreCompleto": "Gonzalo Ibarra",
+    "sector": "RH Y ADM",
+    "area": "",
+    "jefe": "",
+    "rango": "ASISTENTE",
+    "ANTIGUEDAD": "",
+    "Nivel Salarial": ""
+  },
+  {
+    "legajo": "20",
+    "nombre": "Hernan",
+    "apellido": "Quiroga",
+    "nombreCompleto": "Hernan Quiroga",
+    "sector": "MESA OPERACIONES",
+    "area": "",
+    "jefe": "",
+    "rango": "HEAD MESA OPERACIONES",
+    "ANTIGUEDAD": "",
+    "Nivel Salarial": ""
+  },
+  {
+    "legajo": "26",
+    "nombre": "Ivana",
+    "apellido": "Roldan",
+    "nombreCompleto": "Ivana Roldan",
+    "sector": "PRIVATE BANKING",
+    "area": "",
+    "jefe": "",
+    "rango": "HEAD PRIVATE BANKING",
+    "ANTIGUEDAD": "",
+    "Nivel Salarial": ""
+  },
+  {
+    "legajo": "66",
+    "nombre": "Joaquin",
+    "apellido": "Benitez",
+    "nombreCompleto": "Joaquin Benitez",
+    "sector": "RESEARCH",
+    "area": "",
+    "jefe": "",
+    "rango": "HEAD RESEARCH",
+    "ANTIGUEDAD": "",
+    "Nivel Salarial": ""
+  }
+]
